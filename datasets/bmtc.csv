@@ -1,0 +1,56 @@
+bus_no,source,destination,via
+101,Kempegowda Bus Station,Shivajinagar,Majestic
+102,Kempegowda Bus Station,Indiranagar,MG Road
+103,Kempegowda Bus Station,Whitefield,KR Puram
+104,Kempegowda Bus Station,Yelahanka,Hebbal
+105,Kempegowda Bus Station,BTM Layout,Lalbagh
+201,Majestic,Electronic City,Silk Board
+202,Majestic,Whitefield,KR Puram
+203,Majestic,Marathahalli,Domlur
+204,Majestic,Banashankari,KR Market
+205,Majestic,Yelahanka,Hebbal
+301,Shivajinagar,BTM Layout,Domlur
+302,Shivajinagar,Electronic City,HSR Layout
+303,Shivajinagar,Whitefield,Indiranagar
+304,Shivajinagar,Kengeri,Rajajinagar
+305,Shivajinagar,Yelahanka,Hebbal
+335E,Majestic,Whitefield,Indiranagar
+335F,Majestic,ITPL,Marathahalli
+335G,Majestic,Brookefield,Kundalahalli
+356A,Shivajinagar,Electronic City,Silk Board
+356B,Shivajinagar,HSR Layout,BTM Layout
+356C,Shivajinagar,Electronic City,HSR Layout
+401,Kengeri,Majestic,Rajajinagar
+402,Majestic,Yelahanka,Hebbal
+403,Kengeri,Whitefield,KR Puram
+404,Kengeri,Electronic City,Nice Road
+405,Kengeri,Banashankari,RR Nagar
+500A,Banashankari,ITPL,Marathahalli
+500B,Banashankari,Whitefield,Silk Board
+500C,Banashankari,Yelahanka,Hebbal
+500D,Silk Board,Yelahanka,Bellandur
+500E,Silk Board,Whitefield,Marathahalli
+500F,Silk Board,KR Puram,Bellandur
+600A,KR Puram,Majestic,Ulsoor
+600B,KR Puram,Yelahanka,Hebbal
+600C,KR Puram,Electronic City,Marathahalli
+600D,KR Puram,BTM Layout,Silk Board
+600E,KR Puram,Kengeri,Nice Road
+600F,KR Puram,Electronic City,Marathahalli
+365,KR Market,Hebbal,Palace Road
+366,KR Market,Whitefield,MG Road
+367,KR Market,BTM Layout,Lalbagh
+368,KR Market,Electronic City,Silk Board
+369,KR Market,Yelahanka,Hebbal
+700A,Yelahanka,Majestic,Hebbal
+700B,Yelahanka,Whitefield,KR Puram
+700C,Yelahanka,Electronic City,Hebbal
+700D,Yelahanka,Banashankari,Hebbal
+800A,Electronic City,Majestic,Silk Board
+800B,Electronic City,Whitefield,Marathahalli
+800C,Electronic City,Yelahanka,Silk Board
+800D,Electronic City,Kengeri,Nice Road
+900A,Whitefield,Majestic,KR Puram
+900B,Whitefield,Yelahanka,KR Puram
+900C,Whitefield,Electronic City,Marathahalli
+900D,Whitefield,Banashankari,Silk Board
